@@ -4,7 +4,6 @@ This page is full of pictures and block diagrams of what we are going to do (who
 - [Block Diagram](#Block)
 - [Hardware](#hardware)
 - [Assembly](#as)
-  - [fritzing](#frit)
   - [pictures](#pic)
 - [in use](#use)
 - [a few more](#more)
@@ -21,9 +20,6 @@ This page is full of pictures and block diagrams of what we are going to do (who
 
 
 # <a name="as"></a>Assembly
-
-
-# <a name="frit"></a>fritzing
 
 
 # <a name="pic"></a>Pictures
