@@ -48,7 +48,7 @@ GND        GND
 ![connect_to_mega](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/IMG_20190303_192400.jpg)
 
 See it in action (no audio)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DczcwX6qwa0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<video src="https://www.youtube.com/embed/DczcwX6qwa0" width="320" height="200" controls preload></video>
 
 
 # <a name="more"></a>A few More
