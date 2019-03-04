@@ -6,7 +6,6 @@ This page is full of pictures and block diagrams of what we are going to do (who
 - [Assembly](#as)
   - [pictures](#pic)
 - [in use](#use)
-- [a few more](#more)
 
 # <a name="Block"></a>Block Diagram
 
@@ -25,18 +24,18 @@ This Arduino Board is based on the Atmel 2560 Microcontroller, which provides a 
 This provides us free space to use the ADC pins after installing the Display.
 
 # <a name="as"></a>Assembly
-https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/working_ungrounded.jpg
+![working_ungrounded](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/working_ungrounded.jpg)
 This picture shows the assembled setup up and running. Since the ADC channel being used is not grounded externally, the ADC is picking up stray electric fields. The top right of the Screen shows the settings currently being used.
 
 # <a name="pic"></a>Pictures
-https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/set%20rate%20to%208.jpg
+![set_rate_to8_time_per_div](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/set%20rate%20to%208.jpg)
 This picture shows setting the display 'Time/Division' setting to setting '8'(0.2seconds/division) in the Rate array 
 
 # <a name="use"></a>In use
 
 ADXL335 example - 
 
-https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/3ax_accel.jpg
+![accel2](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/3ax_accel.jpg)
 ADXL335 used in the test to display changes in the output while being accelerated in x-direction.
 
 Connect the ADXL335 3-axis accelerometer to the Arduino Mega as follows
@@ -47,7 +46,6 @@ GND        GND
 ![accel_sensor_connections](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/accel_connec.jpg)
 ![connect_to_mega](https://github.com/wayri/Arduino-Oscilloscope/blob/master/Working_Pictures/IMG_20190303_192400.jpg)
 
-See it in action (no audio)
-[adxl335-Arduino-Oscilloscope](https://www.youtube.com/embed/DczcwX6qwa0)
+## See it in action (no audio) [adxl335-Arduino-Oscilloscope](https://www.youtube.com/embed/DczcwX6qwa0)
 
-# <a name="more"></a>A few More
+
